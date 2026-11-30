@@ -1,0 +1,17 @@
+I ran your code. Below is everything it printed, and the figures are attached as images in order (fig_01, fig_02, ...).
+
+Look at the results carefully and answer:
+1. What do you conclude from each figure? Refer to what you actually see, not what you expected.
+2. Do these results change any of your earlier decisions (chart choice, transformations, columns to drop or keep, encoding, model or metric)? For each change: what and why. If you change nothing, explain why your decisions still hold.
+3. If you would change any code, give the full corrected code in ONE code block.
+
+Printed output:
+```
+=== Full Feature Set (Physiological + Behavioral) ===
+LogisticRegression (Baseline)        | Macro F1: 0.6679 ± 0.0226 | Weighted Kappa: 0.8007 ± 0.0067
+HistGradientBoosting (Recommended)   | Macro F1: 0.8388 ± 0.0685 | Weighted Kappa: 0.9948 ± 0.0045
+
+=== Pre-Sleep Risk Set Only (No Post-Sleep Leakage) ===
+LogisticRegression (Baseline)        | Macro F1: 0.2959 ± 0.0045 | Weighted Kappa: 0.3433 ± 0.0165
+HistGradientBoosting (Recommended)   | Macro F1: 0.3416 ± 0.0078 | Weighted Kappa: 0.3231 ± 0.0107
+```

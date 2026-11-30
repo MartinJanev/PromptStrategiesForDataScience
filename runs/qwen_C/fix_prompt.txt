@@ -1,0 +1,17 @@
+Your code raised this error:
+
+```
+Traceback (most recent call last):
+  File "/var/folders/js/n4vwsx2n5dz2xd5r9bnpv4xr0000gn/T/ipykernel_58703/279893910.py", line 30, in run_llm_code
+    exec(compile(code_file.read_text(encoding="utf-8"), str(code_file), "exec"),
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         {"df": df.copy(), "pd": pd, "np": np, "plt": plt, "sns": sns, "__name__": "__main__"})
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/martinjanev/PycharmProjects/PromptStrategiesForDataScience/runs/qwen_C/code.py", line 47, in <module>
+    bp = ax.boxplot(data_to_plot, labels=target_order, patch_artist=True, widths=0.6)
+  File "/Users/martinjanev/PycharmProjects/PromptStrategiesForDataScience/.venv/lib/python3.14/site-packages/matplotlib/_api/deprecation.py", line 477, in wrapper
+    return func(*args, **kwargs)
+TypeError: Axes.boxplot() got an unexpected keyword argument 'labels'. Did you mean 'label'?
+```
+
+Please fix it. Give the full corrected code in ONE code block, with the same figure numbering.

@@ -1,0 +1,96 @@
+
+================================================================================
+MODEL RECOMMENDATION AND EVALUATION METRIC
+================================================================================
+
+BASED ON THE EDA ANALYSIS:
+
+1. TARGET VARIABLE CHARACTERISTICS:
+   - Multi-class classification (4 categories: No Debt, Mild, Moderate, Severe)
+   - Potential class imbalance (need to verify exact distribution from Figure 1)
+   - Ordinal nature (severity increases from No Debt → Severe)
+
+2. KEY FINDINGS FROM EDA:
+   - Strong relationships expected between:
+     * total_sleep_hours (lower hours → higher debt)
+     * next_day_fatigue_score (higher fatigue → higher debt)
+     * sleep_efficiency_pct (lower efficiency → higher debt)
+     * sleep_onset_latency_min (longer latency → higher debt)
+     * awakenings_count (more awakenings → higher debt)
+   - Behavioral factors matter:
+     * screen_time_before_bed_min
+     * caffeine_intake_mg
+     * physical_activity_min
+   - Categorical predictors:
+     * chronotype (Night Owls may have different patterns)
+     * occupation (Students vs Professionals)
+     * primary_app_category (Social Media vs others)
+
+3. RECOMMENDED MODEL: RANDOM FOREST CLASSIFIER
+
+   WHY RANDOM FOREST?
+   a) Handles mixed data types well (numeric + categorical after encoding)
+   b) Robust to outliers and non-linear relationships
+   c) Provides feature importance rankings
+   d) Less prone to overfitting than single decision trees
+   e) Works well with moderate class imbalance
+   f) No need for feature scaling
+   g) Captures interactions between features automatically
+
+   ALTERNATIVES CONSIDERED AND REJECTED:
+   - Logistic Regression: Rejected because it assumes linear relationships and 
+     requires careful handling of multi-class (one-vs-rest). May not capture 
+     complex interactions between sleep behaviors.
+
+   - Gradient Boosting (XGBoost/LightGBM): Considered as strong alternative.
+     Rejected as primary recommendation because Random Forest is simpler to 
+     tune, less prone to overfitting on smaller datasets, and provides similar 
+     performance with less hyperparameter tuning effort. However, GBM could be 
+     tried if RF performance is insufficient.
+
+   - Neural Networks: Rejected due to limited data (8500 rows), complexity, 
+     and lack of interpretability compared to tree-based methods.
+
+   - SVM: Rejected because it scales poorly with large feature sets and 
+     requires extensive preprocessing and parameter tuning for multi-class.
+
+4. RECOMMENDED EVALUATION METRIC: WEIGHTED F1-SCORE
+
+   WHY WEIGHTED F1-SCORE?
+   a) Accounts for class imbalance by weighting each class's F1-score by its 
+      support (number of true instances)
+   b) Balances precision and recall, important when misclassification costs 
+      may differ (missing "Severe" cases is worse than false positives)
+   c) More informative than accuracy alone, especially with imbalanced classes
+   d) Better than macro F1 when classes have very different frequencies
+
+   ALTERNATIVES CONSIDERED AND REJECTED:
+   - Accuracy: Rejected because it can be misleading with imbalanced classes.
+     A model predicting only the majority class could have high accuracy but 
+     poor practical utility.
+
+   - Macro F1-Score: Rejected because it treats all classes equally regardless 
+     of size. If "Severe" is rare, we still want good performance on it, but 
+     weighted F1 better reflects overall performance across the actual 
+     distribution.
+
+   - Confusion Matrix alone: Useful for diagnosis but not a single metric for 
+     model comparison. Should be used alongside F1-score.
+
+   - ROC-AUC: Less suitable for multi-class problems and doesn't directly 
+     reflect the ordinal nature of sleep debt severity.
+
+5. PREPROCESSING RECOMMENDATIONS:
+   - Encode categorical features using One-Hot Encoding or Ordinal Encoding
+   - For chronotype and occupation, consider ordinal encoding if there's a 
+     natural ordering, otherwise one-hot
+   - Handle blue_light_filter_on (boolean) as binary (0/1)
+   - No need for scaling with Random Forest
+   - Consider creating interaction features (e.g., screen_time × brightness)
+   - Address class imbalance if severe using class_weight='balanced' in RF
+
+6. ADDITIONAL METRICS TO MONITOR:
+   - Per-class F1-scores (especially for "Severe" category)
+   - Confusion matrix to understand misclassification patterns
+   - Feature importance plot to validate domain knowledge
+

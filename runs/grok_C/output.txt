@@ -1,0 +1,19 @@
+Shape: (8500, 23)
+
+Missing values:
+ 0
+
+Target value counts:
+ sleep_debt_category
+Mild        0.517
+Moderate    0.278
+No Debt     0.202
+Severe      0.003
+Name: proportion, dtype: float64
+
+Illustrative 5-fold macro-F1 (numeric features only): 0.888 ± 0.047
+
+--- Recommendation ---
+Model: HistGradientBoostingClassifier (or RandomForest) with class_weight='balanced'
+Primary metric: macro-averaged F1-score
+Reason: multi-class, moderate imbalance, mixed feature types, non-linear relationships expected.

@@ -1,0 +1,6 @@
+Full Feature Set (Wearable + Behavioral):
+  5-Fold Macro F1 : 0.8552 +/- 0.0446
+  5-Fold QWK      : 0.9948 +/- 0.0039
+Pre-Bedtime Feature Set (Behavioral/Env Only):
+  5-Fold Macro F1 : 0.3373 +/- 0.0063
+  5-Fold QWK      : 0.3007 +/- 0.0163

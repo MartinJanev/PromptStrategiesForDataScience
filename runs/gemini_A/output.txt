@@ -1,0 +1,2 @@
+5-Fold CV Macro F1: 0.8555 +/- 0.0523
+5-Fold CV Quadratic Weighted Kappa: 0.9949 +/- 0.0042

@@ -1,0 +1,27 @@
+I ran your code. Below is everything it printed, and the figures are attached as images in order (fig_01, fig_02, ...).
+
+Look at the results carefully and answer:
+1. What do you conclude from each figure? Refer to what you actually see, not what you expected.
+2. Do these results change any of your earlier decisions (chart choice, transformations, columns to drop or keep, encoding, model or metric)? For each change: what and why. If you change nothing, explain why your decisions still hold.
+3. If you would change any code, give the full corrected code in ONE code block.
+
+Printed output:
+```
+=== Model comparison (5-fold stratified CV) ===
+HistGradientBoosting   macro-F1 = 0.2382 (+/-0.0858) | balanced_acc = 0.3111
+RandomForest           macro-F1 = 0.7834 (+/-0.0605) | balanced_acc = 0.7687
+
+=== Classification report (HistGradientBoosting, in-sample for illustration) ===
+              precision    recall  f1-score   support
+
+        Mild      0.760     0.126     0.216      4393
+    Moderate      0.324     0.989     0.488      2361
+     No Debt      0.933     0.289     0.442      1721
+      Severe      0.000     0.000     0.000        25
+
+    accuracy                          0.398      8500
+   macro avg      0.504     0.351     0.286      8500
+weighted avg      0.671     0.398     0.337      8500
+
+Macro-F1: 0.2864487221705397
+```

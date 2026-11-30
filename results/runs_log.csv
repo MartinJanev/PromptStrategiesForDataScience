@@ -1,0 +1,23 @@
+run_id,ai_model,strategy,repeat,model_version,Free/Paid,date,chat_link,needed_fix,notes
+claude_A,claude,A,1,Sonnet 5.5 Medium effort,Paid (Pro),22-11-2026,https://claude.ai/share/b62346dd-16a8-407f-9ef2-7c98afd92ef2,no,though figures 7–8 exist
+gemini_A,gemini,A,1,4 Hydrogen Medium,Paid (Plus),22-11-2026,https://share.gemini.google/JpJb7HVmJqBs,no,
+deepseek_A,deepseek,A,1,DeepSeek-V3.1,Free,22-11-2026,https://chat.deepseek.com/share/k0v9y2r270140me1dj,yes,
+chatgpt_A,chatgpt,A,1,GPT-6,Free,22-11-2026,https://chatgpt.com/share/6b02d93f-4f5c-83eb-88f6-15d6c90a1b78,no,
+qwen_A,qwen,A,1,Qwen3.7 Fast,Free,22-11-2026,https://www.qwen.com/s/0f3417fd-ca7e-4aed-9268-358e36beedee?fev=0.3.49,no,step 2 split into 2 messages (upload limit)
+claude_B,claude,B,1,Sonnet 5.5 Medium effort,Paid (Pro),22-11-2026,https://claude.ai/share/7c5dcefd-15d5-48c1-8360-ac393f802215,no,
+gemini_B,gemini,B,1,4 Hydrogen Medium,Paid (Plus),22-11-2026,https://share.gemini.google/k2YZAhoGugus,no,
+deepseek_B,deepseek,B,1,DeepSeek-V3.1,Free,22-11-2026,https://chat.deepseek.com/share/i3qtgrwr54ti7my6f5,no,
+chatgpt_B,chatgpt,B,1,GPT-6,Free,22-11-2026,https://chatgpt.com/share/6b02d955-2138-83eb-b1de-c8611b481984,no,
+qwen_B,qwen,B,1,Qwen3.7 Fast,Free,22-11-2026,https://www.qwen.com/s/60e6de75-b9f3-4aef-9753-34377531225a?fev=0.3.49,yes,step 2 split into 2 messages (upload limit)
+claude_C,claude,C,1,Sonnet 5.5 Medium effort,Paid (Pro),22-11-2026,https://claude.ai/share/fe678334-4c7f-4103-b698-2c65ff78dc24,no,
+gemini_C,gemini,C,1,4 Hydrogen Medium,Paid (Plus),22-11-2026,https://share.gemini.google/LzLuSLpf4zPF,no,
+deepseek_C,deepseek,C,1,DeepSeek-V3.1,Free,22-11-2026,https://chat.deepseek.com/share/b207x2ttgalfgziqi7,no,
+chatgpt_C,chatgpt,C,1,GPT-6,Free,22-11-2026,https://chatgpt.com/share/6b02da9d-55d4-83ed-bf35-a346ad53681f,no,waited 1 day due to upload limits
+qwen_C,qwen,C,1,Qwen3.7 Fast,Free,22-11-2026,https://www.qwen.com/s/de0324b3-1f71-48c7-a8f0-6433b7d1a4b1?fev=0.3.49,yes,step 2 split into 2 messages (upload limit)
+claude_B_r2,claude,B,2,Sonnet 5.5 Medium effort,Paid (Pro),22-11-2026,https://claude.ai/share/af49a635-556f-4deb-b591-536ec3c40c79,no,
+claude_B_r3,claude,B,3,Sonnet 5.5 Medium effort,Paid (Pro),22-11-2026,https://claude.ai/share/e030a345-20e9-49dc-8b8c-9408776a615b,no,
+gemini_B_r2,gemini,B,2,4 Hydrogen Medium,Paid (Plus),22-11-2026,https://share.gemini.google/5jE7nMwFLD3s,no,
+gemini_B_r3,gemini,B,3,4 Hydrogen Medium,Paid (Plus),22-11-2026,https://share.gemini.google/mqygujiqU91M,no,
+grok_A,grok,A,1,Grok 4.5 Fast,Free,22-11-2026,https://grok.com/share/c2hhcmQtMi1jb3B5_2b59647f-cbb1-46f2-8f0b-40e2802af800,no,
+grok_B,grok,B,1,Grok 4.5 Fast,Free,22-11-2026,https://grok.com/share/c2hhcmQtMi1jb3B5_7c876f2e-2525-42be-bd7f-59765c88c5d6,no,
+grok_C,grok,C,1,Grok 4.5 Fast,Free,22-11-2026,https://grok.com/share/c2hhcmQtMi1jb3B5_6d7e5d91-86a1-46ec-8697-a27a4dc75041,no,

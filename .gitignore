@@ -1,0 +1,14 @@
+# Python / Jupyter
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# IDE and OS
+.idea/
+.vscode/
+.DS_Store
+
+# Downloaded archive (the CSV is already in the repo)
+*.zip

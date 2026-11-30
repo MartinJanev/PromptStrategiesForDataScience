@@ -1,0 +1,16 @@
+Your code raised this error:
+
+```
+Traceback (most recent call last):
+  File "/var/folders/js/n4vwsx2n5dz2xd5r9bnpv4xr0000gn/T/ipykernel_58703/279893910.py", line 30, in run_llm_code
+    exec(compile(code_file.read_text(encoding="utf-8"), str(code_file), "exec"),
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+         {"df": df.copy(), "pd": pd, "np": np, "plt": plt, "sns": sns, "__name__": "__main__"})
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/martinjanev/PycharmProjects/PromptStrategiesForDataScience/runs/deepseek_A/code.py", line 181, in <module>
+    "Logistic Regression": LogisticRegression(max_iter=2000, multi_class="multinomial"),
+                           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: LogisticRegression.__init__() got an unexpected keyword argument 'multi_class'
+```
+
+Please fix it. Give the full corrected code in ONE code block, with the same figure numbering.

@@ -1,0 +1,135 @@
+I ran your code. Below is everything it printed, and the figures are attached as images in order (fig_01, fig_02, ...).
+
+Look at the results carefully and answer:
+1. What do you conclude from each figure? Refer to what you actually see, not what you expected.
+2. Do these results change any of your earlier decisions (chart choice, transformations, columns to drop or keep, encoding, model or metric)? For each change: what and why. If you change nothing, explain why your decisions still hold.
+3. If you would change any code, give the full corrected code in ONE code block.
+
+Printed output:
+```
+Dataset shape: (8500, 23)
+
+Dataset information:
+<class 'pandas.DataFrame'>
+RangeIndex: 8500 entries, 0 to 8499
+Data columns (total 23 columns):
+ #   Column                      Non-Null Count  Dtype  
+---  ------                      --------------  -----  
+ 0   user_id                     8500 non-null   int64  
+ 1   age                         8500 non-null   int64  
+ 2   gender                      8500 non-null   str    
+ 3   chronotype                  8500 non-null   str    
+ 4   occupation                  8500 non-null   str    
+ 5   bedtime_hour                8500 non-null   float64
+ 6   screen_time_before_bed_min  8500 non-null   int64  
+ 7   primary_app_category        8500 non-null   str    
+ 8   screen_brightness_pct       8500 non-null   int64  
+ 9   blue_light_filter_on        8500 non-null   bool   
+ 10  caffeine_intake_mg          8500 non-null   int64  
+ 11  caffeine_last_hour          8500 non-null   float64
+ 12  physical_activity_min       8500 non-null   int64  
+ 13  room_temperature_f          8500 non-null   float64
+ 14  ambient_noise_db            8500 non-null   float64
+ 15  sleep_onset_latency_min     8500 non-null   float64
+ 16  total_sleep_hours           8500 non-null   float64
+ 17  rem_sleep_pct               8500 non-null   float64
+ 18  deep_sleep_pct              8500 non-null   float64
+ 19  awakenings_count            8500 non-null   int64  
+ 20  sleep_efficiency_pct        8500 non-null   float64
+ 21  next_day_fatigue_score      8500 non-null   float64
+ 22  sleep_debt_category         8500 non-null   str    
+dtypes: bool(1), float64(10), int64(7), str(5)
+memory usage: 1.4 MB
+None
+
+First five observations:
+   user_id  age  gender    chronotype    occupation  bedtime_hour  \
+0        1   32  Female  Intermediate       Student         23.94   
+1        2   26  Female  Intermediate       Student          0.06   
+2        3   34    Male     Night Owl  Professional          1.48   
+3        4   43  Female  Intermediate  Professional         22.42   
+4        5   25    Male    Early Bird  Professional         22.43   
+
+   screen_time_before_bed_min primary_app_category  screen_brightness_pct  \
+0                         102         Social Media                    100   
+1                          14     Short-Form Video                     87   
+2                          58            Messaging                     76   
+3                          48         Social Media                     56   
+4                          29            Streaming                     96   
+
+   blue_light_filter_on  ...  room_temperature_f  ambient_noise_db  \
+0                 False  ...                73.5              32.6   
+1                  True  ...                66.8              44.3   
+2                  True  ...                68.0              45.6   
+3                 False  ...                72.3              42.3   
+4                  True  ...                80.1              10.0   
+
+   sleep_onset_latency_min  total_sleep_hours  rem_sleep_pct  deep_sleep_pct  \
+0                     60.3               5.67           15.2            13.5   
+1                     24.5               7.42           16.9            22.3   
+2                     21.9               6.98           20.2            18.5   
+3                     34.5               7.67           14.4            17.3   
+4                     37.4               6.31           16.6            16.1   
+
+   awakenings_count  sleep_efficiency_pct  next_day_fatigue_score  \
+0                11                  63.7                    8.85   
+1                 1                  92.9                    2.98   
+2                 2                  84.6                    3.90   
+3                 6                  79.9                    4.81   
+4                 0                  89.3                    3.88   
+
+   sleep_debt_category  
+0             Moderate  
+1              No Debt  
+2                 Mild  
+3              No Debt  
+4                 Mild  
+
+[5 rows x 23 columns]
+
+Missing values:
+user_id                       0
+age                           0
+gender                        0
+chronotype                    0
+occupation                    0
+bedtime_hour                  0
+screen_time_before_bed_min    0
+primary_app_category          0
+screen_brightness_pct         0
+blue_light_filter_on          0
+caffeine_intake_mg            0
+caffeine_last_hour            0
+physical_activity_min         0
+room_temperature_f            0
+ambient_noise_db              0
+sleep_onset_latency_min       0
+total_sleep_hours             0
+rem_sleep_pct                 0
+deep_sleep_pct                0
+awakenings_count              0
+sleep_efficiency_pct          0
+next_day_fatigue_score        0
+sleep_debt_category           0
+dtype: int64
+
+Duplicate rows: 0
+
+Descriptive statistics:
+                             count unique               top  freq       mean  \
+user_id                     8500.0    NaN               NaN   NaN     4250.5   
+age                         8500.0    NaN               NaN   NaN  28.099647   
+gender                        8500      3            Female  4106        NaN   
+chronotype                    8500      3      Intermediate  3466        NaN   
+occupation                    8500      5      Professional  2980        NaN   
+bedtime_hour                8500.0    NaN               NaN   NaN  13.883186   
+screen_time_before_bed_min  8500.0    NaN               NaN   NaN  53.744118   
+primary_app_category          8500      7  Short-Form Video  2468        NaN   
+screen_brightness_pct       8500.0    NaN               NaN   NaN  68.770235   
+blue_light_filter_on          8500      2             False  5563        NaN   
+caffeine_intake_mg          8500.0    NaN               NaN   NaN      79.65   
+caffeine_last_hour          8500.0    NaN               NaN   NaN  15.905871   
+physical_activity_min       8500.0    NaN               NaN   NaN  29.761882   
+room_temperature_f          8500.0
+[... output truncated ...]
+```

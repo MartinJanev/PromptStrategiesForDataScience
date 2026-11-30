@@ -1,0 +1,8 @@
+
+=== Full Feature Set (Physiological + Behavioral) ===
+LogisticRegression (Baseline)        | Macro F1: 0.6679 ± 0.0226 | Weighted Kappa: 0.8007 ± 0.0067
+HistGradientBoosting (Recommended)   | Macro F1: 0.8388 ± 0.0685 | Weighted Kappa: 0.9948 ± 0.0045
+
+=== Pre-Sleep Risk Set Only (No Post-Sleep Leakage) ===
+LogisticRegression (Baseline)        | Macro F1: 0.2959 ± 0.0045 | Weighted Kappa: 0.3433 ± 0.0165
+HistGradientBoosting (Recommended)   | Macro F1: 0.3416 ± 0.0078 | Weighted Kappa: 0.3231 ± 0.0107

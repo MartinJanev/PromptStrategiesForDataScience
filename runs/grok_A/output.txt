@@ -1,0 +1,3 @@
+LogisticRegression: Acc=0.746, Macro-F1=0.637
+RandomForest: Acc=0.979, Macro-F1=0.735
+GradientBoosting: Acc=0.999, Macro-F1=0.999

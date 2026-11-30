@@ -1,0 +1,5 @@
+         features                 model  macro_F1    QWK
+0  Pre-sleep only   Logistic (balanced)     0.300  0.345
+1  Pre-sleep only  HistGradientBoosting     0.340  0.312
+2    All features   Logistic (balanced)     0.667  0.801
+3    All features  HistGradientBoosting     0.855  0.995

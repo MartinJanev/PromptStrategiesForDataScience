@@ -1,0 +1,5 @@
+           features              model  accuracy  macro_F1    QWK
+0      All features  LogReg (balanced)     0.788     0.667  0.801
+1      All features  HistGB (balanced)     0.995     0.842  0.995
+2  Behavioural only  LogReg (balanced)     0.365     0.300  0.345
+3  Behavioural only  HistGB (balanced)     0.461     0.337  0.316

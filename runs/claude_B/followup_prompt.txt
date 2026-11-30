@@ -1,0 +1,28 @@
+I ran your code. Below is everything it printed, and the figures are attached as images in order (fig_01, fig_02, ...).
+
+Look at the results carefully and answer:
+1. What do you conclude from each figure? Refer to what you actually see, not what you expected.
+2. Do these results change any of your earlier decisions (chart choice, transformations, columns to drop or keep, encoding, model or metric)? For each change: what and why. If you change nothing, explain why your decisions still hold.
+3. If you would change any code, give the full corrected code in ONE code block.
+
+Printed output:
+```
+Feature set                 Model  Macro-F1
+0    All features   Logistic regression  0.675628
+1    All features  HistGradientBoosting  0.873985
+2  Pre-sleep only   Logistic regression  0.299763
+3  Pre-sleep only  HistGradientBoosting  0.331971
+              precision    recall  f1-score   support
+
+     No Debt       0.33      0.43      0.38       344
+        Mild       0.56      0.46      0.51       879
+    Moderate       0.44      0.50      0.47       472
+      Severe       0.00      0.00      0.00         5
+
+    accuracy                           0.46      1700
+   macro avg       0.33      0.35      0.34      1700
+weighted avg       0.48      0.46      0.47      1700
+
+Macro-F1: 0.33787356844142336
+QWK: 0.30169110622725925
+```

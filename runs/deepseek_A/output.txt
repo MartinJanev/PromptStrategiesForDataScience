@@ -1,0 +1,23 @@
+sleep_debt_category
+No Debt     0.202471
+Mild        0.516824
+Moderate    0.277765
+Severe      0.002941
+Name: proportion, dtype: float64
+Dummy (majority)          | macro-F1 = 0.1704 ± 0.0001 | Balanced Acc = 0.2500 ± 0.0000
+Logistic Regression       | macro-F1 = 0.6216 ± 0.0349 | Balanced Acc = 0.6089 ± 0.0232
+Random Forest             | macro-F1 = 0.7275 ± 0.0021 | Balanced Acc = 0.7290 ± 0.0027
+Hist Gradient Boosting    | macro-F1 = 0.3325 ± 0.1228 | Balanced Acc = 0.3896 ± 0.0806
+
+Classification report (Random Forest, test set):
+              precision    recall  f1-score   support
+
+        Mild       0.98      0.97      0.98       879
+    Moderate       0.94      1.00      0.97       472
+     No Debt       0.99      0.96      0.98       344
+      Severe       0.00      0.00      0.00         5
+
+    accuracy                           0.97      1700
+   macro avg       0.73      0.73      0.73      1700
+weighted avg       0.97      0.97      0.97      1700
+

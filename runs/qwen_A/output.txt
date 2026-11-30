@@ -1,0 +1,19 @@
+
+=== MODEL RECOMMENDATION SUMMARY ===
+
+Recommended Model: Random Forest Classifier or Gradient Boosting (XGBoost/LightGBM)
+
+Reasons:
+1. Handles mixed data types (numeric + categorical)
+2. Captures non-linear relationships
+3. Robust to outliers
+4. Provides feature importance
+5. Works well with 8500 samples
+
+Recommended Evaluation Metric: Weighted F1-Score
+
+Reasons:
+1. Multi-class classification with imbalanced classes
+2. Balances precision and recall
+3. Accounts for class imbalance
+4. More informative than accuracy

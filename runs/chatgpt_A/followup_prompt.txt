@@ -1,0 +1,127 @@
+I ran your code. Below is everything it printed, and the figures are attached as images in order (fig_01, fig_02, ...).
+
+Look at the results carefully and answer:
+1. What do you conclude from each figure? Refer to what you actually see, not what you expected.
+2. Do these results change any of your earlier decisions (chart choice, transformations, columns to drop or keep, encoding, model or metric)? For each change: what and why. If you change nothing, explain why your decisions still hold.
+3. If you would change any code, give the full corrected code in ONE code block.
+
+Printed output:
+```
+Dataset shape: (8500, 23)
+
+Data types:
+user_id                         int64
+age                             int64
+gender                            str
+chronotype                        str
+occupation                        str
+bedtime_hour                  float64
+screen_time_before_bed_min      int64
+primary_app_category              str
+screen_brightness_pct           int64
+blue_light_filter_on             bool
+caffeine_intake_mg              int64
+caffeine_last_hour            float64
+physical_activity_min           int64
+room_temperature_f            float64
+ambient_noise_db              float64
+sleep_onset_latency_min       float64
+total_sleep_hours             float64
+rem_sleep_pct                 float64
+deep_sleep_pct                float64
+awakenings_count                int64
+sleep_efficiency_pct          float64
+next_day_fatigue_score        float64
+sleep_debt_category               str
+dtype: object
+
+Missing values:
+user_id                       0
+age                           0
+gender                        0
+chronotype                    0
+occupation                    0
+bedtime_hour                  0
+screen_time_before_bed_min    0
+primary_app_category          0
+screen_brightness_pct         0
+blue_light_filter_on          0
+caffeine_intake_mg            0
+caffeine_last_hour            0
+physical_activity_min         0
+room_temperature_f            0
+ambient_noise_db              0
+sleep_onset_latency_min       0
+total_sleep_hours             0
+rem_sleep_pct                 0
+deep_sleep_pct                0
+awakenings_count              0
+sleep_efficiency_pct          0
+next_day_fatigue_score        0
+sleep_debt_category           0
+dtype: int64
+
+Descriptive statistics:
+            user_id          age  gender    chronotype    occupation  \
+count   8500.000000  8500.000000    8500          8500          8500   
+unique          NaN          NaN       3             3             5   
+top             NaN          NaN  Female  Intermediate  Professional   
+freq            NaN          NaN    4106          3466          2980   
+mean    4250.500000    28.099647     NaN           NaN           NaN   
+std     2453.882977     9.007551     NaN           NaN           NaN   
+min        1.000000    16.000000     NaN           NaN           NaN   
+25%     2125.750000    21.000000     NaN           NaN           NaN   
+50%     4250.500000    27.000000     NaN           NaN           NaN   
+75%     6375.250000    34.000000     NaN           NaN           NaN   
+max     8500.000000    65.000000     NaN           NaN           NaN   
+
+        bedtime_hour  screen_time_before_bed_min primary_app_category  \
+count    8500.000000                 8500.000000                 8500   
+unique           NaN                         NaN                    7   
+top              NaN                         NaN     Short-Form Video   
+freq             NaN                         NaN                 2468   
+mean       13.883186                   53.744118                  NaN   
+std        10.836579                   35.349292                  NaN   
+min         0.000000                    5.000000                  NaN   
+25%         1.090000                   29.000000                  NaN   
+50%        22.200000                   45.000000                  NaN   
+75%        23.150000                   68.000000                  NaN   
+max        24.000000                  240.000000                  NaN   
+
+        screen_brightness_pct blue_light_filter_on  ...  room_temperature_f  \
+count             8500.000000                 8500  ...         8500.000000   
+unique                    NaN                    2  ...                 NaN   
+top                       NaN                False  ...                 NaN   
+freq                      NaN                 5563  ...                 NaN   
+mean                68.770235                  NaN  ...           70.083506   
+std                 18.923090                  NaN  ...            3.962443   
+min                  5.000000                  NaN  ...           58.000000   
+25%                 56.000000                  NaN  ...           67.400000   
+50%                 69.000000                  NaN  ...           70.100000   
+75%                 83.000000                  NaN  ...           72.700000   
+max                100.000000                  NaN  ...           82.000000   
+
+        ambient_noise_db  sleep_onset_latency_min  total_sleep_hours  \
+count        8500.000000              8500.000000        8500.000000   
+unique               NaN                      NaN                NaN   
+top                  NaN                      NaN                NaN   
+freq                 NaN                      NaN                NaN   
+mean           34.972753                31.396459           6.779473   
+std            10.011726                 8.710716           0.865113   
+min            10.000000                 6.000000           3.910000   
+25%            28.200000                25.500000           6.180000   
+50%            35.000000                30.800000           6.770000   
+75%            41.500000                36.700000           7.370000   
+max            70.000000                75.200000           9.690000   
+
+        rem_sleep_pct  deep_sleep_pct  awakenings_count  sleep_efficiency_pct  \
+count     8500.000000     8500.000000       8500.000000           8500.000000   
+unique            NaN             NaN               NaN                   NaN   
+top               NaN             NaN               NaN                   NaN   
+freq              NaN             NaN               NaN                   NaN   
+mean        16.925612       17.541812          2.328941             81.989035   
+std          2.426697        2.377407          1.619038              4.577948   
+min          7.600000        9.100000          0.000000             59.600000   
+25%         15.300000       15.900000          1.000000             79.100000 
+[... output truncated ...]
+```

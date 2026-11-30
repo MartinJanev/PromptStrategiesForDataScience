@@ -1,0 +1,7 @@
+                             features                   model  macro_F1    QWK
+0         Pre-sleep only (deployable)     Logistic Regression     0.300  0.345
+1         Pre-sleep only (deployable)           Random Forest     0.356  0.359
+2         Pre-sleep only (deployable)  Hist Gradient Boosting     0.341  0.322
+3  Pre-sleep + sleep outcomes (leaky)     Logistic Regression     0.678  0.801
+4  Pre-sleep + sleep outcomes (leaky)           Random Forest     0.728  0.968
+5  Pre-sleep + sleep outcomes (leaky)  Hist Gradient Boosting     0.839  0.995

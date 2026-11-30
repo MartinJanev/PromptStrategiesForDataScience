@@ -1,0 +1,23 @@
+sleep_debt_category
+No Debt     0.202
+Mild        0.517
+Moderate    0.278
+Severe      0.003
+Name: proportion, dtype: float64
+rows with 0 mg caffeine: 103 | their caffeine_last_hour describe:
+ count    103.000000
+mean      15.432039
+std        4.047251
+min        6.000000
+25%       12.500000
+50%       15.200000
+75%       18.000000
+max       23.000000
+Name: caffeine_last_hour, dtype: float64
+                     model            features  f1_mean  f1_std  qwk_mean
+0      Logistic regression  Pre-sleep features    0.300   0.006     0.345
+1            Random forest  Pre-sleep features    0.346   0.008     0.329
+2  Hist. gradient boosting  Pre-sleep features    0.334   0.004     0.317
+3      Logistic regression  All incl. outcomes    0.676   0.021     0.801
+4            Random forest  All incl. outcomes    0.729   0.004     0.970
+5  Hist. gradient boosting  All incl. outcomes    0.874   0.068     0.995

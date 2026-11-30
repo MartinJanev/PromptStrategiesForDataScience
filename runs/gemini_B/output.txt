@@ -1,0 +1,5 @@
+                                     Feature Set                                       Model Macro F1 (Mean ± SD) QWK (Mean ± SD) Accuracy (Mean)
+    Full Features (incl. next_day_fatigue_score)      LogisticRegression (Balanced Baseline)      0.6667 ± 0.0234 0.8000 ± 0.0073          0.7867
+    Full Features (incl. next_day_fatigue_score) HistGradientBoosting (Balanced Recommended)      0.8584 ± 0.0423 0.9948 ± 0.0038          0.9949
+Pre-Wake Features (excl. next_day_fatigue_score)      LogisticRegression (Balanced Baseline)      0.6713 ± 0.0231 0.8008 ± 0.0081          0.7879
+Pre-Wake Features (excl. next_day_fatigue_score) HistGradientBoosting (Balanced Recommended)      0.8646 ± 0.0428 0.9950 ± 0.0037          0.9952
